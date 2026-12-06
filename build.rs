@@ -1,4 +1,4 @@
-#!/usr/bin/env -S -- bash -Eeuo pipefail
+#!/usr/bin/env -S -- bash -Eeuo pipefail -O inherit_errexit -O dotglob -O nullglob -O extglob -O failglob -O globstar
 // || rustc --edition=2021 -o "${T:="$(mktemp)"}" -- "$0" && exec -a "$0" -- "$T" "$0" "$@"
 #![deny(clippy::all, clippy::cargo, clippy::nursery, clippy::pedantic)]
 #![allow(clippy::cargo_common_metadata, clippy::wildcard_dependencies)]
