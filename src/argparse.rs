@@ -34,7 +34,7 @@ pub struct Arguments {
   #[clap()]
   pub pattern: String,
 
-  /// Replacement pattern, empty = delete
+  /// Replacement pattern, empty = delete, $1 = first regex capture
   #[clap()]
   pub replace: Option<String>,
 
