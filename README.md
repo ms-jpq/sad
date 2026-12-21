@@ -39,7 +39,7 @@ use `--commit` or `-k` to commit changes all at once.
 ```bash
 export GIT_PAGER='<highlighter-of-your-choice>'
 # ^ can be done in your bash/zsh/rc file.
-find "$FIND_ARGS" | sad '<pattern>' '<replacement>'
+fzf "$FZF_ARGS" | sad '<pattern>' '<replacement>'
 ```
 
 Note: `--multi` is passed to fzf so you can select multiple files with `Shift+tab`
@@ -119,7 +119,7 @@ Any `git` compatible colourizer would work. I prefer these two:
 
 By default, `sad` uses smartcase, and multiline matching.
 
-For each options, lowercase toggles on and uppercase toggles off.
+For each option, lowercase toggles on and uppercase toggles off.
 
 ie. `i` => on, `I` => off
 
@@ -220,7 +220,7 @@ command1 | sd '<pattern>' '<replacement>' | command2
 command1 | rg --passthru --replace '<replacement>' -- '<pattern>' | command2
 ```
 
-Take note however, `rg` will `exit 1`, it it finds no matches.
+Take note however, `rg` will `exit 1`, if it finds no matches.
 
 ## Thank yous
 
